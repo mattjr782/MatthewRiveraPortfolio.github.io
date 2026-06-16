@@ -1,0 +1,17 @@
+.header{
+    color: white;
+    position: relative;
+    left: 5%;
+    text-size-adjust: 30%;
+}
+
+.headerBackground{
+    background-color: #5f703e;
+    height: 12%;
+    width: 100%;
+    position: absolute;
+    top: -15px;
+    left: 0;
+    z-index: -1;
+    border-radius: 20px;
+}
