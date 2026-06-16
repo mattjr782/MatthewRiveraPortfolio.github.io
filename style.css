@@ -1,8 +1,10 @@
 .header{
     color: white;
     position: relative;
-    left: 5%;
     text-size-adjust: 30%;
+    left: 1.5%;
+    width: 95%;
+    top: 23%;
 }
 
 .headerBackground{
@@ -10,8 +12,7 @@
     height: 12%;
     width: 100%;
     position: absolute;
-    top: -15px;
+    top: -5%;
     left: 0;
-    z-index: -1;
     border-radius: 20px;
 }
